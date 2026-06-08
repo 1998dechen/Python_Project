@@ -1,0 +1,26 @@
+blue_player,red_player,blue_length,red_length,probability_blue,winner
+Chris P Bacon,Shadow Ninja,13,12,0.52,Chris P Bacon
+x,Fiona so fearless,1,17,0.05555555555555555,Fiona so fearless
+inigo montoyo,Logic Lion,13,10,0.5652173913043478,inigo montoyo
+inigo montoyo,Fiona so fearless,13,17,0.43333333333333335,inigo montoyo
+dataframe,Binary Bear,9,11,0.45,dataframe
+python panda,Logic Lion,12,10,0.5454545454545454,Logic Lion
+dataframe,Logic Lion,9,10,0.47368421052631576,Logic Lion
+this name is surely a winner,Dave the Destructive,28,20,0.5833333333333334,this name is surely a winner
+Chris P. Bacon,Dave the Destructive,14,20,0.4117647058823529,Dave the Destructive
+Inigo Montoyo,Dave the Destructive,13,20,0.3939393939393939,Dave the Destructive
+x,Kiera the Knight,1,16,0.058823529411764705,Kiera the Knight
+Data Frame,Dave the Destructive,10,20,0.3333333333333333,Data Frame
+Python Panda,Logic Lion,12,10,0.5454545454545454,Python Panda
+This name is surely a winner,Kiera the Knight,28,16,0.6363636363636364,This name is surely a winner
+Chris P. Bacon,Captain Code,14,12,0.5384615384615384,Captain Code
+Chris P. Bacon,Alice the Adventurer,14,20,0.4117647058823529,Alice the Adventurer
+Chris P. Bacon,Captain Code,14,12,0.5384615384615384,Captain Code
+Chris P. Bacon,Fiona so fearless,14,17,0.45161290322580644,Chris P. Bacon
+x,Shadow Ninja,1,12,0.07692307692307693,Shadow Ninja
+Inigo Montoyo,Shadow Ninja,13,12,0.52,Inigo Montoyo
+Inigo Montoyo,Binary Bear,13,11,0.5416666666666666,Binary Bear
+Chris P. Bacon,Binary Bear,14,11,0.56,Binary Bear
+DataFrame,Logic Lion,9,10,0.47368421052631576,Logic Lion
+Python Panda,Captain Code,12,12,0.5,Captain Code
+This name is surely a winner,Logic Lion,28,10,0.7368421052631579,Logic Lion
